@@ -1,0 +1,3 @@
+open the chart
+read the 12 values from the chart
+write the json
